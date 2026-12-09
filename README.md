@@ -11,8 +11,6 @@ I'm a first-year DTS student specializing in systems, networking, and cybersecur
 
 I build and break networks, configure firewalls, and enjoy understanding how things work at a low level. Currently preparing for **CCNA**.
 
-- 🔭 Latest project: [School Network Simulation](https://github.com/abdallahfouadg/school-network-simulation) — 3-tier hierarchy, VLANs, ASA firewall, inter-VLAN routing
-- 🛠️ Building: [NetToolkit](https://github.com/abdallahfouadg/nettoolkit) — C# desktop network utility
 - 🌐 Portfolio: [my-digitalcv.netlify.app](https://my-digitalcv.netlify.app)
 - 📫 Reach me: abdallahfouadg@gmail.com
 
