@@ -11,7 +11,7 @@ I'm a first-year DTS student specializing in systems, networking, and cybersecur
 
 I build and break networks, configure firewalls, and enjoy understanding how things work at a low level. Currently preparing for **CCNA**.
 
-- 🌐 Portfolio: [my-digitalcv.netlify.app](https://my-digitalcv.netlify.app)
+- 🌐 Portfolio: [abdallahfouad-cv/](https://abdallahfouad-cv.netlify.app/)
 - 📫 Reach me: abdallahfouadg@gmail.com
 
 ---
