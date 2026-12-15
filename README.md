@@ -5,33 +5,30 @@
 
 ---
 
-## About Me
+# About Me
 
-I'm a first-year DTS student specializing in systems, networking, and cybersecurity — with an atypical background: three years of law before pivoting fully into IT through self-directed learning.
+I'm a final-year DTS student in systems and networks, with an atypical background: three years of law before moving fully into IT through self-directed learning.
 
-I build and break networks, configure firewalls, and enjoy understanding how things work at a low level. Currently preparing for **CCNA**.
+I design and secure enterprise-style networks in the lab: VLAN segmentation, firewalls, centralized authentication, high availability, and threat detection. I did a network & security internship at SOREAD 2M (July – August 2026). Currently working through CCNA 1, 2, 3.
 
-- 🌐 Portfolio: [abdallahfouad-cv/](https://abdallahfouad-cv.netlify.app/)
-- 📫 Reach me: abdallahfouadg@gmail.com
+🌐 Portfolio:[abdallahfouad-cv](https://abdallahfouad-cv.netlify.app/)
+💼 LinkedIn: [abdallah-fouadg](www.linkedin.com/in/abdallah-fouadg)
+📫 Reach me: abdallahfouadg@gmail.com
+
+---
+
+## 🌐 Networking
+## 🛡️ Security
+## 💻 Systems 
 
 ---
 
-## 🛡️ Networking & Security
+## 🧪 Projects
+Secure network infrastructure — SOREAD 2M internship · EVE-NG, 8 VLANs, 3-tier design, pfSense firewall, FreeRADIUS captive portal (AD/LDAP), internal PKI, pfBlockerNG, Squid with SSL inspection
+High-availability network infrastructure (in progress) · pfSense CARP + pfsync, HSRP, Active Directory, DNS, DHCP, GPO on segmented VLANs
+End-of-year project (PFA), 2026 · School LAN simulation in Packet Tracer: VLANs, inter-VLAN routing, ASA firewall, ACLs, DNS and DHCP servers
 
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-![pfSense](https://img.shields.io/badge/ASA_Firewall-CC0000?style=for-the-badge&logo=cisco&logoColor=white)
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-005571?style=for-the-badge&logo=internetexplorer&logoColor=white)
-
-## 💻 Systems & Tools
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
-![Packet Tracer](https://img.shields.io/badge/Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-
----
+--- 
 
 ## 📜 Certifications
 
@@ -39,13 +36,13 @@ I build and break networks, configure firewalls, and enjoy understanding how thi
 |-------|--------------|--------|------|
 | 🔵 | Cisco Cybersecurity Operations Fundamentals | Cisco / Coursera | 2026 |
 | 🟡 | Google IT Support Professional Certificate | Google / Coursera | 2026 |
-| ⚪ | CompTIA Security+ Preparation | LearnKartS / Coursera | 2025 |
+| ⚪ | CCNA (loading...)
 
 ---
 
 ## 🌍 Languages
 
-`Arabic` · `Amazigh` · `French (B2/C1)` · `English (B2/C1)`
+`Arabic` · `Amazigh` · `French` · `English`
 
 ---
 
